@@ -1,0 +1,33 @@
+# diff all
+
+# version
+# Betaflight / STM32F405 (S405) 4.5.1 Dec  5 2026 / 20:58:00 (a1b2c3d) MSP API: 1.46
+
+# start the command batch
+batch start
+
+# name: SimQuad
+
+# feature
+feature GPS
+feature TELEMETRY
+
+# serial
+serial 1 64 115200 57600 0 115200
+
+# master
+set gyro_lpf1_static_hz = 250
+set dyn_notch_count = 2
+set motor_pwm_protocol = DSHOT600
+set craft_name = SimQuad
+
+# profile 0
+profile 0
+
+set p_pitch = 52
+set i_pitch = 88
+set d_pitch = 44
+
+batch end
+
+save
