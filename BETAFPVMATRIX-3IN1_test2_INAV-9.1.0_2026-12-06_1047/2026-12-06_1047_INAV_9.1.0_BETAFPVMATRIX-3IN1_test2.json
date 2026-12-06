@@ -1,0 +1,30 @@
+{
+  "appVersion" : "FC Snapshot 0.1.0",
+  "backend" : "dfu-util",
+  "board" : "BETAFPVMATRIX_3IN1",
+  "boardIdentifier" : "M1S3",
+  "bootloader" : {
+    "altSetting" : 0,
+    "memoryLayout" : "@Internal Flash   /0x08000000/256*02Kg",
+    "usbID" : "0483:df11"
+  },
+  "buildDate" : "Nov  9 2026 10:30:20",
+  "createdAt" : "2026-12-06T09:47:30Z",
+  "flash" : {
+    "regionName" : "Internal Flash",
+    "size" : 524288,
+    "startAddress" : "0x08000000"
+  },
+  "formatVersion" : 1,
+  "gitHash" : "064c7d23",
+  "kind" : "full",
+  "label" : "test2",
+  "mcu" : "STM32G473/G474",
+  "mcuFamily" : "stm32g4",
+  "notes" : "",
+  "sha256" : "a3c2e5d2696dce75803172a5e93082143e83a9838aec0c3ccab3c330e791b26c",
+  "snapshotID" : "3E81CBF0-1044-419E-89E5-983DFA7555E4",
+  "targetName" : "BETAFPVMATRIX_3IN1",
+  "variant" : "INAV",
+  "version" : "9.1.0"
+}
