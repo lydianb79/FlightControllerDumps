@@ -18,9 +18,10 @@
   "formatVersion" : 1,
   "gitHash" : "064c7d23",
   "kind" : "full",
-  "label" : "",
+  "label" : "test",
   "notes" : "",
   "sha256" : "a3c2e5d2696dce75803172a5e93082143e83a9838aec0c3ccab3c330e791b26c",
+  "snapshotID" : "A9C89424-3C0D-458D-92A4-FB85DC4174A3",
   "targetName" : "BETAFPVMATRIX_3IN1",
   "variant" : "INAV",
   "version" : "9.1.0"
